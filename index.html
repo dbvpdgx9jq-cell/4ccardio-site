@@ -172,6 +172,13 @@ section{padding-block:96px}
 /* 3 physician */
 .physician{background:var(--stone)}
 .np-row{margin-top:72px}
+.staff{margin-top:72px;display:flex;flex-direction:column;gap:18px}
+.staff .kicker{color:var(--gold)}
+.staff-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:1px solid var(--rule)}
+.staff-grid li{display:flex;flex-direction:column;gap:4px;padding:18px 16px 18px 0}
+.staff-grid strong{font-family:var(--serif);font-weight:500;font-size:1.25rem;color:var(--ink)}
+.staff-grid span{color:var(--ink-2);font-size:.95rem}
+@media (max-width:900px){.staff{margin-top:48px}.staff-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.staff-grid li{border-bottom:1px solid var(--rule)}}
 .team-head{margin-bottom:56px;display:flex;flex-direction:column;gap:14px}
 .team-head .kicker{color:var(--gold)}
 h3.ph{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:-0.01em;margin:0;font-size:clamp(1.7rem,3vw,2.4rem)}
@@ -334,7 +341,7 @@ footer a{color:var(--on-night)}
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="kicker">Cardiologist in Miami &amp; Doral</p>
-      <h1>Advanced heart &amp; vascular care, from a team you know by name.</h1>
+      <h1>Advanced heart &amp; vascular care in Miami and Doral.</h1>
       <p class="lede">From routine heart evaluations and advanced testing to minimally invasive treatment of blocked arteries and vein disease, in our offices in Miami and Doral.</p>
       <div class="hero-cta">
         <a class="btn btn-red" href="tel:+13058561064">Call 305.856.1064</a>
@@ -346,7 +353,7 @@ footer a{color:var(--on-night)}
       <img class="mark" src="logo-mark.svg" alt="">
       <svg class="ecg" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40H170l8-7 8 7h14l6 9 10-40 10 54 6-23h16q10-15 20 0H600"/></svg>
       <div class="team-card">
-        <p class="kicker">Your care team</p>
+        <p class="kicker">Your providers</p>
         <div><p class="doc-name">Marcos G. Valerio, MD, FACC</p><p class="doc-role">Cardiologist &middot; Interventional cardiology</p></div>
         <div><p class="doc-name">Valerie Valerio, APRN, DNP</p><p class="doc-role">Nurse practitioner &middot; Doctor of Nursing Practice</p></div>
       </div>
@@ -413,8 +420,8 @@ footer a{color:var(--on-night)}
 <!-- 03 Physician -->
 <section class="physician" id="physician" aria-labelledby="phys-h">
   <div class="wrap team-head">
-    <p class="kicker">Meet your care team</p>
-    <h2 id="phys-h">The two people you'll see.</h2>
+    <p class="kicker">Meet our team</p>
+    <h2 id="phys-h">The people who care for you.</h2>
   </div>
   <div class="wrap phys-grid">
     <figure class="portrait">
@@ -461,6 +468,16 @@ footer a{color:var(--on-night)}
         <div><dt>Sees patients</dt><dd>Main office, Monday to Friday</dd></div>
       </dl>
     </div>
+  </div>
+  <div class="wrap staff">
+    <p class="kicker">Our office team</p>
+    <ul class="staff-grid">
+      <li><strong>Yamaheli Ramos</strong><span>Office manager</span></li>
+      <li><strong>Jesslaine Ayala</strong><span>Front desk</span></li>
+      <li><strong>Kassar Romero</strong><span>Medical assistant</span></li>
+      <li><strong>Avigail Hernandez</strong><span>Medical assistant</span></li>
+      <li><strong>Damian Mendoza</strong><span>Ultrasound technician</span></li>
+    </ul>
   </div>
 </section>
 
