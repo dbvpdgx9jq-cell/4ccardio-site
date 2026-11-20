@@ -22,7 +22,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <meta property="og:url" content="https://4ccardio.com/">
 <meta property="og:type" content="website">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "4 Chambers Cardiology", "alternateName": ["Four Chambers Cardiology", "4ccardio"], "url": "https://4ccardio.com/"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "4 Chambers Cardiology", "alternateName": "Four Chambers Cardiology", "legalName": "MV528 Corp", "url": "https://4ccardio.com/", "logo": "https://4ccardio.com/4cc-logo.png", "telephone": "+1-305-856-1064", "faxNumber": "+1-305-856-0644", "medicalSpecialty": ["Cardiovascular", "VascularSurgery"], "availableLanguage": ["English", "Spanish"], "openingHours": "Mo-Fr 08:00-17:00", "priceRange": "$$", "address": {"@type": "PostalAddress", "streetAddress": "4100 SW 57th Ave", "addressLocality": "Miami", "addressRegion": "FL", "postalCode": "33155", "addressCountry": "US"}, "department": [{"@type": "MedicalClinic", "name": "4 Chambers Cardiology – 815 NW 57th Ave", "telephone": "+1-305-856-1064", "address": {"@type": "PostalAddress", "streetAddress": "815 NW 57th Ave, Suite 100", "addressLocality": "Miami", "addressRegion": "FL", "postalCode": "33126", "addressCountry": "US"}}, {"@type": "MedicalClinic", "name": "4 Chambers Cardiology – Doral", "telephone": "+1-305-856-1064", "address": {"@type": "PostalAddress", "streetAddress": "7725 NW 48th St, Suite 100", "addressLocality": "Doral", "addressRegion": "FL", "postalCode": "33166", "addressCountry": "US"}}], "physician": {"@type": "Physician", "name": "Marcos G. Valerio, MD, FACC", "medicalSpecialty": "Cardiovascular", "url": "https://4ccardio.com/#physician", "description": "Board certified in cardiovascular disease and interventional cardiology."}, "availableService": [{"@type": "MedicalProcedure", "name": "Preoperative cardiac evaluation", "url": "https://4ccardio.com/cardiac-clearance.html"}, {"@type": "MedicalProcedure", "name": "Peripheral angiography and intervention", "url": "https://4ccardio.com/pad-treatment.html"}, {"@type": "MedicalTest", "name": "Echocardiogram"}, {"@type": "MedicalTest", "name": "Nuclear stress test"}, {"@type": "MedicalTest", "name": "Vascular ultrasound and ankle-brachial index"}, {"@type": "MedicalProcedure", "name": "Radiofrequency vein ablation", "url": "https://4ccardio.com/vein-treatment.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "4 Chambers Cardiology", "alternateName": "Four Chambers Cardiology", "legalName": "MV528 Corp", "url": "https://4ccardio.com/", "logo": "https://4ccardio.com/4cc-logo.png", "telephone": "+1-305-856-1064", "faxNumber": "+1-305-856-0644", "medicalSpecialty": ["Cardiovascular", "VascularSurgery"], "availableLanguage": ["English", "Spanish"], "openingHours": "Mo-Fr 08:00-17:00", "priceRange": "$$", "address": {"@type": "PostalAddress", "streetAddress": "4100 SW 57th Ave", "addressLocality": "Miami", "addressRegion": "FL", "postalCode": "33155", "addressCountry": "US"}, "department": [{"@type": "MedicalClinic", "name": "4 Chambers Cardiology – 815 NW 57th Ave", "telephone": "+1-305-856-1064", "address": {"@type": "PostalAddress", "streetAddress": "815 NW 57th Ave, Suite 100", "addressLocality": "Miami", "addressRegion": "FL", "postalCode": "33126", "addressCountry": "US"}}, {"@type": "MedicalClinic", "name": "4 Chambers Cardiology – Doral", "telephone": "+1-305-856-1064", "address": {"@type": "PostalAddress", "streetAddress": "7725 NW 48th St, Suite 100", "addressLocality": "Doral", "addressRegion": "FL", "postalCode": "33166", "addressCountry": "US"}}], "physician": {"@type": "Physician", "name": "Marcos G. Valerio, MD, FACC", "medicalSpecialty": "Cardiovascular", "url": "https://4ccardio.com/#physician", "description": "Board certified in cardiovascular disease and interventional cardiology."}, "employee": [{"@type": "Person", "name": "Valerie Valerio, APRN, DNP", "jobTitle": "Nurse practitioner"}], "availableService": [{"@type": "MedicalProcedure", "name": "Preoperative cardiac evaluation", "url": "https://4ccardio.com/cardiac-clearance.html"}, {"@type": "MedicalProcedure", "name": "Peripheral angiography and intervention", "url": "https://4ccardio.com/pad-treatment.html"}, {"@type": "MedicalTest", "name": "Echocardiogram"}, {"@type": "MedicalTest", "name": "Nuclear stress test"}, {"@type": "MedicalTest", "name": "Vascular ultrasound and ankle-brachial index"}, {"@type": "MedicalProcedure", "name": "Radiofrequency vein ablation", "url": "https://4ccardio.com/vein-treatment.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Red+Hat+Display:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap">
 <style>
@@ -172,6 +172,13 @@ section{padding-block:96px}
 /* 3 physician */
 .physician{background:var(--stone)}
 .np-row{margin-top:72px}
+.team-head{margin-bottom:56px;display:flex;flex-direction:column;gap:14px}
+.team-head .kicker{color:var(--gold)}
+h3.ph{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:-0.01em;margin:0;font-size:clamp(1.7rem,3vw,2.4rem)}
+.team-card{position:relative;display:flex;flex-direction:column;gap:18px}
+.team-card .kicker{color:var(--gold-l)}
+.team-card .doc-name{font-size:1.65rem}
+@media (max-width:900px){.team-head{margin-bottom:32px}.team-card .doc-name{font-size:1.3rem}.team-card{gap:12px}}
 @media (max-width:900px){.np-row{margin-top:48px}}
 .phys-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:start}
 .portrait{aspect-ratio:4/5;border-radius:24px;background:linear-gradient(160deg,#2C2627,#1A1718);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;color:var(--on-night)}
@@ -297,7 +304,7 @@ footer a{color:var(--on-night)}
     </a>
     <nav class="nav" aria-label="Main">
       <a href="#expertise">Expertise</a>
-      <a href="#physician">Our physician</a>
+      <a href="#physician">Our team</a>
       <a href="#vascular">Vascular care</a>
       <a href="#locations">Locations</a>
       <a href="#visit">Patients</a>
@@ -312,7 +319,7 @@ footer a{color:var(--on-night)}
     <a href="/limb-preservation.html">Foot wounds &amp; limb care</a>
     <a href="/vein-treatment.html">Vein treatment</a>
     <a href="/cardiac-clearance.html">Before surgery</a>
-    <a href="#physician">Our physician</a>
+    <a href="#physician">Our team</a>
     <a href="#locations">Locations</a>
     <a href="#visit">Patient information</a>
     <a href="#referring">For physicians</a>
@@ -327,7 +334,7 @@ footer a{color:var(--on-night)}
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="kicker">Cardiologist in Miami &amp; Doral</p>
-      <h1>Advanced heart &amp; vascular care, led by an interventional cardiologist.</h1>
+      <h1>Advanced heart &amp; vascular care, from a team you know by name.</h1>
       <p class="lede">From routine heart evaluations and advanced testing to minimally invasive treatment of blocked arteries and vein disease, in our offices in Miami and Doral.</p>
       <div class="hero-cta">
         <a class="btn btn-red" href="tel:+13058561064">Call 305.856.1064</a>
@@ -335,19 +342,20 @@ footer a{color:var(--on-night)}
       </div>
       <p class="habla">Se habla espa&ntilde;ol &nbsp;&middot;&nbsp; Monday to Friday</p>
     </div>
-    <aside class="hero-art" aria-label="About Dr. Valerio"><!-- Office or procedure-room photo can go here: add <img class="hero-photo" src="office.jpg" alt=""> as the first child -->
+    <aside class="hero-art" aria-label="Our care team"><!-- Office or procedure-room photo can go here: add <img class="hero-photo" src="office.jpg" alt=""> as the first child -->
       <img class="mark" src="logo-mark.svg" alt="">
       <svg class="ecg" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40H170l8-7 8 7h14l6 9 10-40 10 54 6-23h16q10-15 20 0H600"/></svg>
-      <div>
-        <p class="doc-name">Marcos G. Valerio, MD, FACC</p>
-        <p class="doc-role">Interventional cardiologist &middot; Founder</p>
+      <div class="team-card">
+        <p class="kicker">Your care team</p>
+        <div><p class="doc-name">Marcos G. Valerio, MD, FACC</p><p class="doc-role">Cardiologist &middot; Interventional cardiology</p></div>
+        <div><p class="doc-name">Valerie Valerio, APRN, DNP</p><p class="doc-role">Nurse practitioner &middot; Doctor of Nursing Practice</p></div>
       </div>
       <div class="trained">
-        <p class="kicker">Trained in New York</p>
+        <p class="kicker">Our practice</p>
         <ul>
-          <li><span>NewYork-Presbyterian / Columbia</span><span>Internal medicine</span></li>
-          <li><span>Westchester Medical Center</span><span>Cardiology</span></li>
-          <li><span>Lenox Hill Hospital</span><span>Interventional</span></li>
+          <li><span>Heart care</span><span>Consults, testing, follow-up</span></li>
+          <li><span>Arteries &amp; veins</span><span>Minimally invasive procedures</span></li>
+          <li><span>Three offices</span><span>Miami &amp; Doral</span></li>
         </ul>
       </div>
     </aside>
@@ -404,16 +412,20 @@ footer a{color:var(--on-night)}
 
 <!-- 03 Physician -->
 <section class="physician" id="physician" aria-labelledby="phys-h">
+  <div class="wrap team-head">
+    <p class="kicker">Meet your care team</p>
+    <h2 id="phys-h">The two people you'll see.</h2>
+  </div>
   <div class="wrap phys-grid">
     <figure class="portrait">
       <img src="dr-valerio.jpg" width="800" height="1000" alt="Dr. Marcos G. Valerio">
-      <figcaption class="cap"><strong>Dr. Marcos G. Valerio</strong><span>Interventional cardiologist &middot; Founder</span></figcaption>
+      <figcaption class="cap"><strong>Dr. Marcos G. Valerio</strong><span>Cardiologist &middot; Interventional cardiology</span></figcaption>
     </figure>
     <div class="phys-copy">
-      <p class="kicker">Meet your physician</p>
-      <h2 id="phys-h">New York training. Miami practice.</h2>
+      <p class="kicker">Cardiologist</p>
+      <h3 class="ph">Marcos G. Valerio, MD, FACC</h3>
       <p class="pull">Dr. Valerio is board certified in both cardiovascular disease and interventional cardiology, and treats the heart, arteries and veins in one practice.</p>
-      <p>After training in New York, he moved to Miami in 2018 and founded 4 Chambers Cardiology in 2020. A native Spanish speaker, he sees patients in English and Spanish.</p>
+      <p>After training in New York, he moved to Miami in 2018 and opened 4 Chambers Cardiology in 2020. A native Spanish speaker, he sees patients in English and Spanish.</p>
       <dl class="cred-grid">
         <div><dt>Board certification</dt><dd>Cardiovascular Disease</dd></div>
         <div><dt>Board certification</dt><dd>Interventional Cardiology</dd></div>
@@ -439,8 +451,8 @@ footer a{color:var(--on-night)}
       <figcaption class="cap"><strong>Valerie Valerio, APRN, DNP</strong><span>Nurse practitioner</span></figcaption>
     </figure>
     <div class="phys-copy">
-      <p class="kicker">Meet your nurse practitioner</p>
-      <h2>Valerie Valerio, APRN, DNP</h2>
+      <p class="kicker">Nurse practitioner</p>
+      <h3 class="ph">Valerie Valerio, APRN, DNP</h3>
       <p>Valerie is an advanced practice registered nurse with a Doctor of Nursing Practice. She sees patients for consultations and follow-up visits at our main office, Monday through Friday.</p>
       <dl class="cred-grid">
         <div><dt>Degree</dt><dd>Doctor of Nursing Practice</dd></div>
